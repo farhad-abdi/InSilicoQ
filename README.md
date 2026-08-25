@@ -1,3 +1,5 @@
+
+
 ![Logo](./img/LOGO.PNG)
 [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1x11iRW3juud9GJt3kvZA24tzGrR4xaWc?usp=sharing)
 
@@ -14,7 +16,7 @@ and Quantum Machine Learning Algorithms.The applications included in the first s
 
 __Installation__
 ``` bash
-$pip install git+https://github.com/farhad-abdi/InSilicoQ.git
+pip install git+https://github.com/farhad-abdi/InSilicoQ.git
 ```
 
 __Peurly quantum computation procedures__
@@ -58,8 +60,3 @@ If you are a researcher in quantum computing, drug design or machine learning fe
  - [x] Reading Fasta
  - [x] Transformers
  - [x] Add support for Torch on real device
-
-
-
-
-
